@@ -1,0 +1,15 @@
+{
+  "id": "cambie-jooken-wagner-mean-order-comparison",
+  "revision": 2,
+  "problem_ids": ["cambie-jooken-wagner-mean-order-comparison"],
+  "topic": "Mean orders of tree subgraphs and connected vertex sets",
+  "title": "Comparing mean subtree and connected-set orders: a sharp boundary for Cambie, Jooken and Wagner's question",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "Question 1.9 of Cambie, Jooken and Wagner (arXiv:2508.20593v2, Section 1) asks whether every connected graph has mean subtree order at least its mean connected-set order. ElonSG gave a negative answer with a two-cycle construction (Mean Subtree Order in Graphs with One Cycle, Section 2 and reference 5, https://projectdiderot.com/papers/a5341dd6-bb4c-4425-8224-62190f6e6210); the strict inequality in favour of the subtree mean for unicyclic graphs was proved in Theorem 1 of that preprint. We determine the exact reversal threshold t = 466 for the original scaled family, extend the construction to three parameters, and give a 4641-vertex counterexample.",
+  "summary": "For the 6003-vertex witness, the Lean declarations induced_exact_moments and tree_exact_moments establish the moment pairs, exactGap establishes their positive mean difference, and result proves the negation of the universal comparison. The scaled family reverses the inequality from parameter 466 onward; the second witness has 4641 vertices. These and the one-cycle comparison are covered by written proofs, with exact arithmetic checks for the polynomial identities, signs and witness moments.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6dd6a130331ebf5ba0528792627f32569fbbb3b0/D5/S3/Combinatorics/Graph/BoundedDegree/CambieQ19Summation.lean"
+}

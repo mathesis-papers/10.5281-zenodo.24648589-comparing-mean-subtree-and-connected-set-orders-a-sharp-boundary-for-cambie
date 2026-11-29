@@ -1,9 +1,27 @@
-# Mathesis paper template
+# Comparing mean subtree and connected-set orders: a sharp boundary for Cambie, Jooken and Wagner's question
 
-One repository for one exact Mathesis paper version. This template has no selected paper and no example books.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+Question 1.9 of Cambie, Jooken and Wagner (arXiv:2508.20593v2, Section 1) asks whether every connected graph has mean subtree order at least its mean connected-set order. ElonSG gave a negative answer with a two-cycle construction (Mean Subtree Order in Graphs with One Cycle, Section 2 and reference 5, https://projectdiderot.com/papers/a5341dd6-bb4c-4425-8224-62190f6e6210); the strict inequality in favour of the subtree mean for unicyclic graphs was proved in Theorem 1 of that preprint. We determine the exact reversal threshold t = 466 for the original scaled family, extend the construction to three parameters, and give a 4641-vertex counterexample.
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [cambie-jooken-wagner-mean-order-comparison](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cambie-jooken-wagner-mean-order-comparison?version=2)
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `paper.py fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+## How to cite
+
+Haobo Ma, Wenlin Zhang (2026). Comparing mean subtree and connected-set orders: a sharp boundary for Cambie, Jooken and Wagner's question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cambie-jooken-wagner-mean-order-comparison?version=2
+
+## Statement progress
+
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Proposition (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6dd6a130331ebf5ba0528792627f32569fbbb3b0/D5/S3/Combinatorics/Graph/BoundedDegree/CambieQ19Summation.lean) | No public receipt |
+| Theorem (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6dd6a130331ebf5ba0528792627f32569fbbb3b0/D5/S3/Combinatorics/Graph/BoundedDegree/CambieQ19Summation.lean) | No public receipt |
+| Corollary (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6dd6a130331ebf5ba0528792627f32569fbbb3b0/D5/S3/Combinatorics/Graph/BoundedDegree/CambieQ19Summation.lean) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6dd6a130331ebf5ba0528792627f32569fbbb3b0/D5/S3/Combinatorics/Graph/BoundedDegree/CambieQ19Summation.lean) | No public receipt |
+
+## Contributions
+
+Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).
