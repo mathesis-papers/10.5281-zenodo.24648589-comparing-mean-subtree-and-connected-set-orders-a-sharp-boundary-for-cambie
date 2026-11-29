@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "cambie-jooken-wagner-mean-order-comparison",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/cambie-jooken-wagner-mean-order-comparison",
-  "site_url": "https://papers.trureturing.org/cambie-jooken-wagner-mean-order-comparison/",
   "doi": "10.5281/zenodo.24648590",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/cambie-jooken-wagner-mean-order-comparison",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/cambie-jooken-wagner-mean-order-comparison/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "cambie-jooken-wagner-mean-order-comparison"
 }
